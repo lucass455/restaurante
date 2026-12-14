@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block titulo %}Cardápio - Bonne Cuisine {% endblock %}
+
+{% block conteudo %}
+    <header class="hero">
+        <h1>Nosso Cardápio</h1>
+        <p>Ingredientes selecionados, preparo artesanal e pedido direto da mesa.</p>
+    </header>
+
+    <div class="filtros-categoria">
+        <a href="/" class="chip {% if not categoria_ativa %}ativo{% endif %}">Todos</a>
+        <a href="/?categoria=Lanches" class="chip {% if categoria_ativa == 'Lanches' %}ativo{% endif %}">Lanches</a>
+        <a href="/?categoria=Pizzas" class="chip {% if categoria_ativa == 'Pizzas' %}ativo{% endif %}">Pizzas</a>
+        <a href="/?categoria=Pratos_Executivos" class="chip {% if categoria_ativa == 'Pratos_Executivos' %}ativo{% endif %}">Pratos Executivos</a>
+        <a href="/?categoria=Bebidas" class="chip {% if categoria_ativa == 'Bebidas' %}ativo{% endif %}"></a>
+        <a href="/?categoria=Sobremesas" class="chip {% if categoria_ativa == 'Bebidas' %}ativo{% endif %}">Sobremesas</a>
+    </div>
+
+    <form method="GET" action="/" class="barra-busca">
+        <input type="text" name="q" value="{{ termo }}" placeholder="Bucar prato ou Ingredientes (ex: bacon, chocolate, suco)...">
+        <button type="submit">Pesquisar</button>
+        {% if termo or categoria_ativa %}
+            <a href="/" class="btn-limpar">Limpar</a>
+        {% endif %}
+    </form>
+
+    <div class="grade-pratos">
+        {% for p in pratos %}
+            <article class="card-prato {% if p['disponivel'] == 0 %}esgotado{% endif %}">
+                <div class="card-imagem">
+                    <img src="{{ p['imagem_url'] }}" alt="{{ p['nome'] }}">
+                    <span class="badge-categoria">{{ p['categoria'] }}</span>
+                    {% if p['disponivel'] == 0 %}
+                        <span class="badge-esgotado">Esgotado</span>
+                    {% endif %}
+                </div>
+            </article>
+
+    </div>
+    
