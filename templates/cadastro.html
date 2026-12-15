@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block titulo %}Novo Prato - Bonne Cuisine{% endblock %}
+
+{% block conteudo %}
+    <h1>Adicionar Prato ao Cardápio</h1>
+
+    <form method="POST" class="formulario">
+        <div class="campo">
+            <label for="nome">Nome do Prato:</label>
+            <input type="text" name="nome" id="nome" placeholder="Ex: Risoto de Cogumelos" required>
+        </div>
+
+        <div class="campo-duplo">
+            <div class="campo">
+                <label for="categoria">Categoria:</label>
+                <select id="categoria" name="categoria">
+                    <option value="Lanches">Lanches</option>
+                    <option value="Pizzas">Pizzas</option>
+                    <option value="Pratos Executivos">Pratos Executivos</option>
+                    <option value="Bebidas">Bebidas</option>
+                    <option value="Sobremesas">Sobremesas</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="preco">Preço (R$):</label>
+                <input type="number" name="preco" id="preco" step="0.01" min="1" placeholder="39.90" required>
+            </div>
+        </div>
+        
+        <div class="campo">
+            <label for="imagem_url">Link da Foto (URL da Internet)</label>
+            <input type="url" name="imagem_url" id="imagem_url" placeholder="https://exemplo.com/foto-do-prato.jpg">
+        </div>
+
+        <div class="campo">
+            <label for="descricao">Descrição / Ingredientes:</label>
+            <textarea name="descricao" id="descricao" rows="3" placeholder="Descreva os ingredientes e acompanhamentos..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-salvar">Salvar no Cardápio</button>
+    </form>
+{% endblock %}

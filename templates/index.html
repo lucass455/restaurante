@@ -35,7 +35,29 @@
                         <span class="badge-esgotado">Esgotado</span>
                     {% endif %}
                 </div>
-            </article>
 
+                <div class="card-corpo">
+                    <h2>{{ p['nome'] }}</h2>
+                    <p class="descricao">{{ p['descricao'] }}</p>
+
+                    <div class="card-rodape">
+                        <span class="preco">RS {{ "%.2f"|format(p['preco']) }}</span>
+
+                        {% if p['disponivel'] == 1 %}
+                            <a href="/predidos?prato_id{{ p['id'] }}" class="btn-pedir">Pedir</a>
+                        {% else %}
+                            <span class="indisponivel-texto">Indisponível</span>
+                        {% endif %}
+                    </div>
+                    <div class="admin-acoes">
+                        <a href="/editar/{{ p['id'] }}" class="btn-editar">Editar</a>
+                        <a href="/excluir/{{ p['id'] }}" class="btn-excluir" onclick="return confirm('Remover {{ p['nome'] }} do cardápio?')">Excluir</a>
+                    </div>
+                </div>
+            </article>
+        {% else %}
+            <p class="vazio">Nenhum prato encontrado para essa busca.</p>
+        {% endfor %}
     </div>
+{% endblock %}
     
