@@ -24,7 +24,7 @@
                     <label>Escolha o Prato:</label>
                     <select name="prato_id[]">
                         {% for p in pratos %}
-                            <option value="{{ p['id'] }}" {% if p['id'] == prato_selecionado %}selected{% endif %}>{{ p['nome'] }} (R$ {{ "%.2f"|format(p['preco']) }}</option>
+                            <option value="{{ p['id'] }}" {% if p['id'] == prato_selecionado %}selected{% endif %}>{{ p['nome'] }} (R$ {{ "%.2f"|format(p['preco']) }})</option>
                         {% endfor %}
                     </select>
                 </div>
@@ -32,7 +32,7 @@
                 <div class="campo">
                     <label>Quantidade:</label>
                     <div class="qtd-acoes">
-                        <input type="number" name="Quantidade[]" min="1" max="20" value="1" required>
+                        <input type="number" name="quantidade[]" min="1" max="20" value="1" required>
                         <button type="button" class="btn-remover-item" onclick="removerItem(this)" title="Remover item">X</button>
                     </div>
                 </div>
@@ -70,7 +70,7 @@
                     <td>
                         {{ ped['quantidade'] }}x {{ ped['prato_nome'] }}
                         {% if ped['observacao'] %}
-                            <br><small class="obs">Obs: {{ ped['obsercacao'] }}</small>
+                            <br><small class="obs">Obs: {{ ped['observacao'] }}</small>
                         {% endif %}
                     </td>
                     <td><strong>R$ {{ "%.2f"|format(ped['prato_preco'] * ped['quantidade']) }}</strong></td>
