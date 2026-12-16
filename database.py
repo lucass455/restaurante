@@ -42,28 +42,27 @@ def popular_iniciais():
     if total == 0:
         iniciais = [
             (
-                "Smash Burger Artesanal",
-                "Lanches",
-                "Dois blends de 100g, cheddar cremoso, bacon crocante e maionese "
-                "da casa no pão brioche.",
-                34.90,
-                "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600",
+                "Soupe à l'oignon",
+                "Entradas",
+                "Elaborada com abundância de cebolas fatiadas, manteiga, caldo de carne bovina, vinho branco seco, farinha de trigo, tomilho, fatias de pão baguete e queijo Gruyère ralado.",
+                42.00,
+                "https://cdn.deliway.com.br/blog/base/880/610/aa9/soupe-a-loignon.jpg",
                 1
             ),
             (
-                "Pizza Margherita Napoletana",
-                "Pizzas",
-                "Molho de tomate pelati, mussarela de búfala, manjericão fresco e azeite extravirgem.",
-                52.00,
-                "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600",
+                "Escargots",
+                "Entradas",
+                "Caracóis terrestres comestíveis servidos na própria concha com uma pasta abundante de manteiga, alho picado, salsinha fresca, chalota, sal e pimenta-do-reino.",
+                68.00,
+                "https://images.squarespace-cdn.com/content/v1/6109e64cfe878a0cad199515/6d6425b7-210b-4613-acc2-f703891efd4a/Untitled+design.jpg?format=300w",
                 1
             ),
             (
-                "Filé à Parmegiana",
-                "Pratos Executivos",
-                "Filé empanado crocante coberto com molho artesanal e queijo gratinado. Acompanha arroz e fritas.",
-                46.50,
-                "https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?w=600",
+                "Ratatouille",
+                "Entradas",
+                "Composto por berinjela, abobrinha, pimentões (vermelho e amarelo), tomates maduros, cebola e alho, refogados no azeite de oliva e temperados com ervas de Provence.",
+                48.50,
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAkPSW1mhkJlPHMc4Ei4ytLMzomK8lFBMWXa7MXEiR&s",
                 1
             ),
             (
