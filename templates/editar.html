@@ -15,10 +15,9 @@
             <div class="campo">
                 <label for="categoria">Categoria</label>
                 <select name="categoria" id="categoria">
-                    <option value="Lanches" {% if prato['categoria'] == 'Lanches' %}selected{% endif %}>Lanches</option>
-                    <option value="Pizzas" {% if prato['categoria'] == 'Pizzas' %}selected{% endif %}>Pizzas</option>
-                    <option value="Pratos Executivos" {% if prato['categoria'] == 'Pratos Executivos' %}selected{% endif %}>Pratos Executivos</option>
-                    <option value="Bebidas" {% if prato['categoria'] == 'Bebidas' %}selected{% endif %}>Bebidas</option>
+                    <option value="Entradas" {% if prato['categoria'] == 'Entradas' %}selected{% endif %}>Entradas</option>
+                    <option value="Pratos Principais" {% if prato['categoria'] == 'Pratos Principais' %}selected{% endif %}>Pratos Principais</option>
+                    <option value="Padaria" {% if prato['categoria'] == 'Padaria' %}selected{% endif %}>Padaria</option>
                     <option value="Sobremesas" {% if prato['categoria'] == 'Sobremesas' %}selected{% endif %}>Sobremesas</option>
                 </select>
             </div>
@@ -41,7 +40,7 @@
 
         <div class="campo-checkout">
             <input type="checkbox" name="disponivel" id="disponivel" {% if prato['disponivel'] == 1 %}checked{% endif %}>
-            <label for="disponivel">Prato disponivel para pedidos (desmarque se estiver esgotado)</label>
+            <label for="disponivel">Prato disponível para pedidos (desmarque se estiver esgotado)</label>
         </div>
 
         <div class="botoes">

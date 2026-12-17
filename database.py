@@ -66,19 +66,99 @@ def popular_iniciais():
                 1
             ),
             (
-                "Suco Natural de Laranja",
-                "Bebidas",
-                "Copo de 400ml espremido na hora, sem adição de açúcar.",
-                11.00,
-                "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=600",
+                "Croissant",
+                "Padaria",
+                "Produzido com uma massa folhada à base de farinha de trigo, manteiga em abundância, leite, água, açúcar, sal e fermento biológico.",
+                16.00,
+                "https://conteudo.imguol.com.br/c/entretenimento/7a/2022/04/26/croissant-1650997921922_v2_1170x540.jpg",
                 1
             ),
             (
-                "Brownie com Sorvete",
+                "Quiche Lorraine",
+                "Padaria",
+                "Base de massa quebradiça (pâte brisée) e recheio feito com ovos, creme de leite fresco, pedaços de bacon defumado (lardons), noz-moscada e queijo Gruyère.",
+                34.90,
+                "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc1_ZzXLzI9uuHYEzWUl43GC7eMQ8KZ4EaLVJsZkBQ5WG8laYZUlUgzycEACM",
+                1
+            ),
+            (
+                "Flamiche",
+                "Padaria",
+                "Recheada com talos de alho-poró fatiados, manteiga, creme de leite fresco, ovos inteiros, noz-moscada, sal e pimenta-do-reino, assada sobre massa folhada.",
+                36.00,
+                "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvl2cWq1RSr5Jqh9BOMnj27Y5kPHTSiCufpQt79H00R-D_B8F7",
+                1
+            ),
+            (
+                "Boeuf bourguignon",
+                "Pratos Principais",
+                "Cubos de carne bovina cozidos no vinho tinto seco da Borgonha, bacon defumado, cebolas pérola, cogumelos-de-paris, cenoura, alho, caldo de carne e bouquet garni.",
+                89.00,
+                "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK6x90sHhii9yD_9omECAJOJHUfS-KbCGMtYTJ0V62yCCfaxV3",
+                1
+            ),
+            (
+                "Coq au vin",
+                "Pratos Principais",
+                "Pedaços de frango preparados com vinho tinto seco, bacon em cubos, cogumelos, cebolinhas, alho, cenoura, caldo de galinha, manteiga e ervas aromáticas.",
+                76.00,
+                "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5iIGjlnCILbwfa903Q5aJnNUsyb8E7G8Fvna6atkPIZRTjJ0g",
+                1
+            ),
+            (
+                "Cassoulet",
+                "Pratos Principais",
+                "Feito com feijão-branco, confit de pato, linguiças de porco (saucisse de Toulouse), cortes de carne suína, tomate, alho, cebola, tomilho e louro.",
+                94.00,
+                "https://www.frenchentree.com/wp-content/uploads/2021/05/p082_French112-015.png",
+                1
+            ),
+            (
+                "Blanquette de veau",
+                "Pratos Principais",
+                "Carne de vitela em pedaços, caldo aromático de legumes, cenouras, cebolas, cogumelos-de-paris, manteiga, creme de leite fresco, gemas de ovos e suco de limão.",
+                92.00,
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB7Jo7ay64qhE6RnuCm8sCRsBgq_19VNW75-eEKJyQehtSEWKnc0tE6LiYWHc",
+                1
+            ),
+            (
+                "Steak frites",
+                "Pratos Principais",
+                "Corte nobre de carne bovina grelhado na manteiga e batatas em palito fritas, acompanhado tradicionalmente de manteiga temperada com ervas ou molho béarnaise.",
+                84.50,
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3ZeFKOiOByly3P0iapNDEsHYcnMXYfcxmKMDtsyWrDYI0b-yOkZ82jqPQ&s=10",
+                1
+            ),
+            (
+                "Crème brûlée",
                 "Sobremesas",
-                "Brownie quente de chocolate meio amargo com bola de sorvete de creme e calda.",
-                22.90,
-                "https://images.unsplash.com/photo-1564355808539-22fda35bed7e?w=600",
+                "Preparado com gemas de ovos, creme de leite fresco, açúcar e fava de baunilha, finalizado com uma camada crocante de açúcar maçaricado por cima.",
+                32.00,
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeJHkXAnIQiBOgtHFl4oN5MC_x6OTLURPw2ookLmErnpG8JhGX0Jym1X79E6MphsEakvE0mycqNxRcswXKXko5L_HJEBe-F7nmAXVVIyg&s=10",
+                1
+            ),
+            (
+                "Soufflé de chocolate",
+                "Sobremesas",
+                "Leva chocolate meio amargo derretido, manteiga, gemas e claras de ovos batidas em neve, açúcar e um toque de cacau em pó.",
+                38.00,
+                "https://cdn.deliway.com.br/blog/base/e02/e27/e04/souffle-de-chocolate.jpg",
+                1
+            ),
+            (
+                "Tarte tatin",
+                "Sobremesas",
+                "Torta invertida preparada com maçãs firmes caramelizadas na manteiga sem sal e açúcar, assada sob massa folhada ou quebradiça (pâte brisée).",
+                34.00,
+                "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_rfAgPm81U8HtGkNl1iJJrBVIfk-AUhn1ac1puoCQrlP5ZeWi",
+                1
+            ),
+            (
+                "Macaron",
+                "Sobremesas",
+                "Feito com farinha de amêndoas bem fina, açúcar de confeiteiro e merengue, unidos por recheios variados de ganache de chocolate, geleia de frutas ou buttercream.",
+                24.00,
+                "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdkvIhwHWcBCQCRvypf_QEBboHAoVLdpoXadv13S9o30cP3XNW",
                 1
             )
         ]
@@ -170,5 +250,14 @@ def listar_pedidos():
     """).fetchall()
     con.close()
     return dados
+
+def concluir_pedido(id):
+    con = conectar()
+    con.execute("UPDATE pedidos SET status = 'Pronto' WHERE id = ?", (id,))
+    con.commit()
+    con.close()
+
+criar_tabelas()
+popular_iniciais()
 
 
